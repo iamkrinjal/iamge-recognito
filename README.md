@@ -206,10 +206,10 @@ Note: AWS Rekognition must be available in the selected region.
 ---
 
 👨‍💻 **Developed By:**  
-**Krinjal Matekar **  
+**Krinjal Matekar**  
 🧠 *DevOps & Cloud Engineer*  
 💼 *DevOps Engineer | CI/CD | Docker | Kubernetes | Terraform | Ansible | AWS | Linux | Cloud Automation | Infrastructure as Code!*  
 🌐 [GitHub Profile](https://github.com/iamkrinjal)
-🌐 [linkedin](www.linkedin.com/in/shivam-garud)
+🌐 [linkedin](www.linkedin.com/in/krinjal-matekar)
 
 
