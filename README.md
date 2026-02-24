@@ -210,6 +210,6 @@ Note: AWS Rekognition must be available in the selected region.
 🧠 *DevOps & Cloud Engineer*  
 💼 *DevOps Engineer | CI/CD | Docker | Kubernetes | Terraform | Ansible | AWS | Linux | Cloud Automation | Infrastructure as Code!*  
 🌐 [GitHub Profile](https://github.com/iamkrinjal)
-🌐 [linkedin](www.linkedin.com/in/krinjal-matekar)
+🌐 [linkedin](https://www.linkedin.com/in/krinjal-matekar-1bb9b4320/)
 
 
